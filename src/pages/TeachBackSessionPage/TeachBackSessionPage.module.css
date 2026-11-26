@@ -1,0 +1,18 @@
+.main { flex: 1; width: 100%; max-width: 80rem; margin: 0 auto; padding: var(--lg); display: grid; grid-template-columns: 1fr; gap: var(--lg); align-items: start; }
+.conversation { display: flex; flex-direction: column; overflow: hidden; background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+.roleBar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--md); padding: var(--md) var(--lg); background: var(--surface-container); border-bottom: 1px solid var(--outline); }
+.roleLeft { display: flex; align-items: center; gap: var(--md); }
+.roleText { display: flex; flex-direction: column; }
+.nameRow { display: flex; align-items: center; gap: var(--sm); }
+.name { font: var(--t-title-md); }
+.chip { padding: var(--xs) var(--sm); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-full); font: var(--t-label-sm); color: var(--on-surface-variant); }
+.tagline { font: var(--t-body-sm); color: var(--on-surface-variant); }
+.role { display: inline-flex; align-items: center; gap: var(--xs); padding: var(--xs) var(--sm); background: var(--primary-container); color: var(--on-primary-container); border: 1px solid var(--outline); border-radius: var(--r-full); font: var(--t-label-sm); }
+.roleIcon { color: var(--primary); }
+.thread { display: flex; flex-direction: column; gap: var(--lg); padding: var(--lg); }
+.side { min-width: 0; }
+@media (min-width: 1024px) {
+  .main { grid-template-columns: repeat(12, 1fr); }
+  .conversation { grid-column: span 8; }
+  .side { grid-column: span 4; position: sticky; top: 96px; }
+}

@@ -1,0 +1,12 @@
+.card { height: 100%; display: flex; flex-direction: column; justify-content: space-between; gap: var(--md); padding: calc(var(--lg) - 1px); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); cursor: pointer; transition: background-color var(--ease); }
+.card:hover { background: var(--surface-container); }
+.selected, .selected:hover { background: var(--primary-container); border: 2px solid var(--primary); padding: calc(var(--lg) - 2px); }
+.body { display: flex; flex-direction: column; gap: var(--sm); }
+.head { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--md); }
+.title { font: var(--t-title-md); }
+.selected .title, .selected .desc, .selected .foot { color: var(--on-primary-container); }
+.pill { display: inline-flex; align-items: center; gap: var(--xs); flex-shrink: 0; padding: var(--xs) var(--sm); border-radius: var(--r-full); background: var(--surface-container); color: var(--on-surface-variant); font: var(--t-label-sm); }
+.pillOn { background: var(--primary); color: var(--on-primary); }
+.desc { font: var(--t-body-sm); color: var(--on-surface-variant); text-wrap: pretty; }
+.foot { display: flex; justify-content: space-between; padding-top: var(--sm); border-top: 1px solid var(--outline-variant); font: var(--t-label-sm); color: var(--on-surface-variant); font-variant-numeric: tabular-nums; }
+.selected .foot { border-top-color: var(--outline); }

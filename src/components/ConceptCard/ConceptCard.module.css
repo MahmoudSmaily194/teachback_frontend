@@ -1,0 +1,6 @@
+.card { display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+.head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--sm); }
+.title { font: var(--t-title-md); }
+.ref { display: inline-flex; align-items: center; gap: var(--xs); padding: var(--xs) var(--sm); border-radius: var(--r-full); font: var(--t-label-sm); }
+.verified { background: var(--success-container); color: var(--on-success-container); }
+.unverified { background: var(--neutral-container); color: var(--on-neutral-container); }

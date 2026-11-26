@@ -1,0 +1,11 @@
+.aside { display: flex; flex-direction: column; gap: var(--lg); }
+.card { display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+.head { display: flex; align-items: center; gap: var(--sm); }
+.iconBox { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--r-sm); background: var(--primary-container); color: var(--primary); }
+.title { font: var(--t-title-md); }
+.intro { font: var(--t-body-sm); color: var(--on-surface-variant); }
+.list { display: flex; flex-direction: column; gap: var(--md); }
+.step { display: flex; flex-direction: column; gap: var(--xs); padding: var(--md); background: var(--surface-low); border: 1px solid var(--outline-variant); border-radius: var(--r-sm); }
+.stepTitle { font: var(--t-label-md); }
+.stepText { font: var(--t-body-sm); color: var(--on-surface-variant); }
+.actions { display: flex; flex-direction: column; gap: var(--sm); padding-top: var(--md); border-top: 1px solid var(--outline-variant); }

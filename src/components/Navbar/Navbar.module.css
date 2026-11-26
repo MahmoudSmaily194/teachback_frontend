@@ -1,0 +1,18 @@
+.header { position: sticky; top: 0; z-index: 20; background: var(--surface); border-bottom: 1px solid var(--outline); }
+.inner { max-width: 80rem; margin: 0 auto; padding: 0 var(--lg); height: 64px; display: flex; align-items: center; justify-content: space-between; gap: var(--lg); }
+.left, .right, .brand, .user { display: flex; align-items: center; }
+.left { gap: var(--xl); }
+.right { gap: var(--md); }
+.brand { gap: var(--sm); border-radius: var(--r-sm); }
+.logo { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--r-sm); background: var(--primary); color: var(--on-primary); }
+.brandName { font: var(--t-title-md); }
+.nav { display: none; align-items: center; gap: var(--xs); }
+.link { padding: var(--sm) var(--md); border-radius: var(--r-sm); font: var(--t-label-md); color: var(--on-surface-variant); transition: background-color var(--ease), color var(--ease); }
+.link:hover { color: var(--on-surface); background: var(--surface-container); }
+.active, .active:hover { background: var(--primary-container); color: var(--primary); }
+.status { display: none; align-items: center; gap: var(--sm); padding: var(--xs) var(--md); background: var(--surface-container); border: 1px solid var(--outline-variant); border-radius: var(--r-full); font: var(--t-label-sm); color: var(--on-surface-variant); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--primary); }
+.user { gap: var(--sm); }
+.userName { display: none; font: var(--t-label-md); }
+@media (min-width: 640px) { .nav { display: flex; } }
+@media (min-width: 768px) { .status { display: flex; } .userName { display: inline; } }

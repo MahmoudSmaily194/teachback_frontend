@@ -1,0 +1,12 @@
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: var(--sm); padding: var(--sm) var(--md); border-radius: var(--r); border: 1px solid transparent; transition: background-color var(--ease), color var(--ease); }
+.primary { background: var(--primary); color: var(--on-primary); }
+.primary:hover { background: var(--primary-hover); }
+.secondary { background: var(--surface); color: var(--on-surface); border-color: var(--outline); }
+.secondary:hover { background: var(--surface-container); }
+.icon { width: 36px; height: 36px; padding: 0; background: var(--surface); color: var(--on-surface-variant); border-color: var(--outline); border-radius: var(--r-sm); }
+.icon:hover { background: var(--surface-container); color: var(--on-surface); }
+.large { padding: var(--sm) var(--lg); }
+.full { width: 100%; }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.label { font: var(--t-label-md); }
+.labelLg { font: var(--t-label-lg); }
