@@ -1,7 +1,13 @@
-.zone { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: var(--md); padding: var(--xl); background: var(--surface); border: 2px dashed var(--outline); border-radius: var(--r-lg); cursor: pointer; transition: border-color var(--ease), background-color var(--ease); }
-.zone:hover { border-color: var(--primary); }
-.dragging { border-color: var(--primary); background: var(--primary-container); }
-.iconBox { width: 48px; height: 48px; border-radius: var(--r-md); background: var(--primary-container); color: var(--primary); display: flex; align-items: center; justify-content: center; }
-.text { display: flex; flex-direction: column; gap: var(--xs); }
+.zone { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: var(--md); padding: var(--xl); background: linear-gradient(160deg, #FFFFFF 0%, #F1E8FF 55%, #FFE9F4 100%); border: 2px dashed rgba(91,61,245,.6); border-radius: var(--r-lg); cursor: pointer; transition: border-color var(--ease), background-color var(--ease), transform var(--ease), box-shadow var(--ease); }
+.zone::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 50% 0%, rgba(91,61,245,.14), transparent 65%); opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+.zone:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+.zone:hover::before { opacity: 1; }
+.dragging { border-color: var(--teal); background: linear-gradient(180deg, #F2FFFD 0%, #E4F8F5 100%); transform: scale(1.015); box-shadow: 0 0 0 6px rgba(0,194,179,.16), var(--shadow-md); }
+.dragging::before { opacity: 1; background: radial-gradient(circle at 50% 0%, rgba(0,194,179,.2), transparent 65%); }
+.iconBox { position: relative; width: 48px; height: 48px; border-radius: var(--r-md); background: var(--grad-primary); color: var(--on-primary); display: flex; align-items: center; justify-content: center; box-shadow: 0 12px 26px -8px rgba(209,58,184,.8); animation: bob 3.6s ease-in-out infinite; }
+.iconBox::after { content: ''; position: absolute; inset: 0; border-radius: inherit; border: 2px solid var(--primary); opacity: 0; animation: ping 2.8s ease-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes ping { 0% { transform: scale(1); opacity: .55; } 80%, 100% { transform: scale(1.9); opacity: 0; } }
+.text { position: relative; display: flex; flex-direction: column; gap: var(--xs); }
 .title { font: var(--t-title-md); }
 .sub { font: var(--t-body-sm); color: var(--on-surface-variant); }

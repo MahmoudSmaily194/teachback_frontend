@@ -1,6 +1,11 @@
-.card { display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+.card { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease); }
+.card::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: var(--grad-primary); transition: width var(--ease); }
+.card:has(.verified)::before { background: linear-gradient(180deg, #00C2B3, #34D399); }
+.card:has(.unverified)::before { background: linear-gradient(180deg, #B9B2D9, #D8D2EE); }
+.card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: rgba(91,61,245,.35); }
+.card:hover::before { width: 6px; }
 .head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: var(--sm); }
 .title { font: var(--t-title-md); }
 .ref { display: inline-flex; align-items: center; gap: var(--xs); padding: var(--xs) var(--sm); border-radius: var(--r-full); font: var(--t-label-sm); }
-.verified { background: var(--success-container); color: var(--on-success-container); }
+.verified { background: var(--success-container); color: var(--on-success-container); box-shadow: inset 0 0 0 1px rgba(10,127,88,.22); }
 .unverified { background: var(--neutral-container); color: var(--on-neutral-container); }

@@ -1,1 +1,2 @@
-.shell { min-height: 100vh; display: flex; flex-direction: column; }
+.shell { min-height: 100vh; display: flex; flex-direction: column; animation: fadeIn .6s ease backwards; }
+@keyframes fadeIn { from { opacity: 0; } }

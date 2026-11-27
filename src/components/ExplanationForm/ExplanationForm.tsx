@@ -27,7 +27,7 @@ export default function ExplanationForm({ disabled, onSend, onHint, onNext }: Ex
         placeholder="Write your explanation here—for example, what happens to the real interest rate if the central bank raises the nominal rate by 1.5% instead..." />
       <div className={styles.actions}>
         <div className={styles.secondary}>
-          <Button variant="secondary" icon="lightbulb" onClick={onHint} disabled={disabled}>Ask for a clue</Button>
+          <Button variant="secondary" icon="lightbulb" onClick={onHint} disabled={disabled}>Ask for a hint</Button>
           <Button variant="secondary" onClick={onNext} disabled={disabled}>Move to next concept</Button>
         </div>
         <Button type="submit" icon="send" large disabled={disabled}>Send Explanation</Button>

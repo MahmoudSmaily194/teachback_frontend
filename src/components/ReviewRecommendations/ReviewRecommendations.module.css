@@ -1,11 +1,13 @@
 .aside { display: flex; flex-direction: column; gap: var(--lg); }
-.card { display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: var(--surface); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
+.card { display: flex; flex-direction: column; gap: var(--md); padding: var(--lg); background: linear-gradient(180deg, #FFFFFF 0%, #FBF9FF 100%); border: 1px solid var(--outline); border-radius: var(--r-md); box-shadow: var(--shadow-sm); }
 .head { display: flex; align-items: center; gap: var(--sm); }
-.iconBox { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--r-sm); background: var(--primary-container); color: var(--primary); }
+.iconBox { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: var(--r-sm); background: var(--grad-spark); color: #fff; box-shadow: 0 8px 16px -8px rgba(255,111,97,.85); animation: glow 3.2s ease-in-out infinite; }
+@keyframes glow { 0%, 100% { box-shadow: 0 8px 16px -8px rgba(255,111,97,.85); transform: rotate(0deg); } 50% { box-shadow: 0 10px 22px -6px rgba(255,159,90,.95); transform: rotate(-6deg) scale(1.05); } }
 .title { font: var(--t-title-md); }
 .intro { font: var(--t-body-sm); color: var(--on-surface-variant); }
 .list { display: flex; flex-direction: column; gap: var(--md); }
-.step { display: flex; flex-direction: column; gap: var(--xs); padding: var(--md); background: var(--surface-low); border: 1px solid var(--outline-variant); border-radius: var(--r-sm); }
+.step { display: flex; flex-direction: column; gap: var(--xs); padding: var(--md); background: var(--surface-low); border: 1px solid var(--outline-variant); border-radius: var(--r-sm); box-shadow: inset 3px 0 0 var(--teal); transition: transform var(--ease), background-color var(--ease), border-color var(--ease); }
+.step:hover { transform: translateX(4px); background: var(--teal-container); border-color: rgba(0,194,179,.4); }
 .stepTitle { font: var(--t-label-md); }
 .stepText { font: var(--t-body-sm); color: var(--on-surface-variant); }
 .actions { display: flex; flex-direction: column; gap: var(--sm); padding-top: var(--md); border-top: 1px solid var(--outline-variant); }

@@ -1,4 +1,8 @@
-.section { display: flex; flex-direction: column; gap: var(--md); }
+.section { display: flex; flex-direction: column; gap: var(--md); animation: sectionIn .7s var(--spring) backwards; }
+.section:nth-child(2) { animation-delay: .12s; }
+.section:nth-child(3) { animation-delay: .24s; }
+.section:nth-child(n+4) { animation-delay: .36s; }
+@keyframes sectionIn { from { opacity: 0; transform: translateY(18px); } }
 .head { display: flex; align-items: center; gap: var(--sm); }
 .title { font: var(--t-headline-md); letter-spacing: -.2px; }
 .body { display: flex; flex-direction: column; gap: var(--md); }
