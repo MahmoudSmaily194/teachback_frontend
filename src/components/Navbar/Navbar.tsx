@@ -6,7 +6,6 @@ import styles from './Navbar.module.css';
 
 const links = [
   { to: PATHS.upload, label: 'Upload Lecture' },
-  { to: PATHS.upload, label: 'Past Sessions' },
   { to: PATHS.gapReport, label: 'Gap Reports' },
 ];
 export default function Navbar() {
